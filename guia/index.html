@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-udpc — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-udpc/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-udpc</h1><p>Bem-vindo ao Prompt Definitivo de Depuração para Claude! Este prompt sofisticado e cuidadosamente projetado foi desenvolvido para otimizar e aprimorar seu processo de depuração ao trabalhar com Claude 3.5 Sonnet.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-udpc/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-udpc/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-udpc — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-udpc/)</p>
+<h1>Prompt Definitivo de Depuração para Claude</h1>
+<p>!<a href="https://github.com/user-attachments/assets/bf48c21a-7200-441d-b18b-57bf81255627">DALL·E 2024-07-24 17 14 32 - A sleek, modern 16x9 image representing a debugging prompt for GitHub  The image features a dark theme with code snippets, a magnifying glass focusing</a></p>
+<p>Bem-vindo ao Prompt Definitivo de Depuração para Claude! Este prompt sofisticado e cuidadosamente projetado foi desenvolvido para otimizar e aprimorar seu processo de depuração ao trabalhar com Claude 3.5 Sonnet.</p>
+<h2>Estrutura do Prompt</h2>
+<p>O Prompt Definitivo de Depuração para Claude consiste nas seguintes seções principais:</p>
+<p>1. <strong>Variáveis</strong>: Um conjunto de variáveis predefinidas usadas para armazenar informações específicas sobre o cenário de depuração, como o código do projeto anexado, mensagem de erro e tarefa do usuário.</p>
+<p>2. <strong>Espaços Reservados</strong>: Áreas designadas dentro do prompt onde os usuários inserem as informações necessárias para seu caso específico de depuração.</p>
+<p>3. <strong>Blocos de Código</strong>: Seções do prompt onde os usuários anexam os arquivos relevantes do projeto, incluindo código-fonte, logs e arquivos de configuração.</p>
+<p>4. <strong>Raciocínio e Análise</strong>: Seções estruturadas que guiam o processo de pensamento do Claude, desde a geração de previsões até a identificação da causa raiz do erro.</p>
+<p>5. <strong>Explicações e Instruções</strong>: Áreas onde o Claude fornece explicações detalhadas do problema identificado e instruções passo a passo para resolvê-lo.</p>
+<h2>Explicação das Variáveis</h2>
+<p>A tabela a seguir descreve as variáveis inseridas pelo usuário no Prompt Definitivo de Depuração para Claude:</p>
+<table>
+<tr><th>Variável</th><th>Descrição</th><th>Formato de Entrada</th></tr>
+<tr><th>`ATTACHED_PROJECT_CODE`</th><th>Os blocos de código representam seus arquivos de código anexados. Se os arquivos forem pequenos o suficiente, você pode copiar e colar o código dentro. Recomendo que você exporte todo o seu repositório de código em um único arquivo anexado usando minha ferramenta [Code-Repository-to-Text-File](https://github.com/PixelPoser/Code-Repository-to-Text-File) para contornar a restrição de upload de 5 arquivos.</th><th>`&lt;SEU_ARQUIVO_1.py&gt;`, `&lt;SEU_ARQUIVO_2.py&gt;`, `&lt;SEU_ARQUIVO_3.log&gt;` e assim por diante</th></tr>
+<tr><th>`APP_USE_CASE`</th><th>Uma breve descrição do propósito e funcionalidade da aplicação.</th><th>Texto em linguagem natural</th></tr>
+<tr><th>`USER_TASK`</th><th>Uma descrição da tarefa específica que o usuário estava realizando quando o erro ocorreu.</th><th>Texto em linguagem natural</th></tr>
+<tr><th>`ERROR`</th><th>A mensagem de erro ou exceção encontrada durante o cenário de depuração.</th><th>Texto em linguagem natural ou trecho de código</th></tr>
+</table>
+<p>A tabela a seguir descreve as variáveis de saída do Claude. Deixe-as como estão:</p>
+<table>
+<tr><th>Variável</th><th>Descrição</th></tr>
+<tr><th>`PREDICTIONS`</th><th>Suposições fundamentadas do Claude para possíveis causas do erro.</th></tr>
+<tr><th>`SCRATCHPAD`</th><th>Uma área designada para o Claude documentar o processo de raciocínio e análise durante a depuração.</th></tr>
+<tr><th>`PROBLEMATIC_CODE`</th><th>O segmento de código específico identificado como a causa raiz do erro.</th></tr>
+<tr><th>`STEP_BY_STEP_REASONING`</th><th>A explicação detalhada do Claude sobre o processo de depuração, desde a avaliação inicial até a identificação da causa raiz.</th></tr>
+<tr><th>`EXPLANATION`</th><th>A explicação detalhada do Claude sobre por que o segmento de código identificado é a provável causa raiz do erro.</th></tr>
+<tr><th>`DEBUG_INSTRUCTIONS`</th><th>Instruções passo a passo fornecidas pelo Claude para resolver o problema identificado.</th></tr>
+</table>
+<h2>Formato do Bloco de Código</h2>
+<p>Ao anexar arquivos do projeto ao prompt de depuração, basta renomear 'YOUR_FILE_1.py' e assim por diante com o nome do seu arquivo. Você deve ter um para cada arquivo.</p>
+<p>DICA PRO: Tire uma captura de tela ou capturas de tela de toda a pasta do seu repositório e use o seguinte prompt no ChatGPT ou em outra conversa do Claude para automatizar a nomeação das tags XML dos arquivos:</p>
+<p>Exemplo de nomes de arquivos reais para serem usados no prompt principal</p>
+<pre>
+&lt;attached_project_code&gt;
+
+ &lt;business_consulting_chatbot.py&gt;
+ {{Anexado à conversa}}
+&lt;/business_consulting_chatbot.py&gt;
+
+  &lt;business_interviewer.py&gt;
+{{Anexado à conversa}}
+&lt;/business_interviewer.py&gt;
+
+&lt;index.html&gt;
+{{Anexado à conversa}}
+&lt;/index.html&gt;
+
+&lt;pdf_conversion.py&gt;
+ {{Anexado à conversa}}
+&lt;/pdf_conversion.py&gt;
+
+&lt;prompts.py&gt;
+ {{Anexado à conversa}}
+&lt;/prompts.py&gt;
+
+ &lt;/attached_project_code&gt;
+
+</pre>
+<h3>Prompt para nomeação automatizada rápida de tags XML de arquivos:</h3>
+<p>1. Primeiro anexe a captura de tela do repositório:</p>
+<p>!<a href="https://github.com/user-attachments/assets/4b3336d8-61a8-4ed5-b636-f13c072de92e">Screenshot 2024-07-24 at 3 52 39 PM</a></p>
+<p>3. Use o seguinte prompt no ChatGPT ou em outra conversa do Claude para nomeação automatizada:</p>
+<pre>
+Analise o repositório na foto e use o seguinte modelo para criar tags XML para cada arquivo. Deixe o interior intacto. Escreva em bloco de código.
+&quot;&quot;&quot;
+&lt;attached_project_code&gt;
+  &lt;SEU_ARQUIVO_1.py&gt;
+ {{Anexado à conversa}}
+&lt;/SEU_ARQUIVO_1.py&gt;
+
+  &lt;SEU_ARQUIVO_2.py&gt;
+{{Anexado à conversa}}
+&lt;/SEU_ARQUIVO_2.py&gt;
+
+&lt;SEU_ARQUIVO_3.log&gt;
+{{Anexado à conversa}}
+&lt;/SEU_ARQUIVO_3.log&gt;
+
+ &lt;/attached_project_code&gt;
+&quot;&quot;&quot;
+
+</pre>
+<p>Certifique-se de que os blocos de código estejam formatados corretamente e incluídos dentro das tags <code><attached_project_code></code>. Forneça as extensões de arquivo necessárias e destaque de sintaxe específico da linguagem para melhor legibilidade.</p>
+<h2>Raciocínio e Análise</h2>
+<p>O Prompt Definitivo de Depuração para Claude emprega uma abordagem estruturada para guiar o processo de raciocínio e análise do Claude. O prompt divide a tarefa de depuração nas seguintes etapas:</p>
+<p>1. <strong>Avaliação do Erro</strong>: O Claude examina a mensagem de erro fornecida e a tarefa do usuário para obter uma compreensão inicial do problema.</p>
+<p>2. <strong>Geração de Previsões</strong>: Com base na avaliação inicial, o Claude gera previsões fundamentadas para possíveis causas do erro.</p>
+<p>3. <strong>Investigação do Código</strong>: O Claude revisa meticulosamente o código do projeto anexado, focando nos segmentos relacionados à tarefa do usuário e ao erro.</p>
+<p>4. <strong>Refinamento das Previsões</strong>: Usando um processo de eliminação, o Claude refina as previsões verificando ou refutando cada uma com base na análise do código e raciocínio lógico.</p>
+<p>5. <strong>Identificação da Causa Raiz</strong>: O Claude seleciona a causa raiz mais provável das previsões restantes e fornece uma explicação detalhada de por que ela é a culpada.</p>
+<p>6. <strong>Instruções de Depuração</strong>: O Claude gera instruções claras e acionáveis passo a passo para resolver o problema identificado.</p>
+<p>Esta abordagem estruturada garante que o Claude siga um processo de depuração lógico e sistemático, levando a uma resolução de erros precisa e eficiente.</p>
+<h2>Integração e Fluxo de Trabalho</h2>
+<p>O Prompt Definitivo de Depuração para Claude pode ser integrado perfeitamente ao seu fluxo de trabalho de desenvolvimento existente. Aqui estão algumas dicas para uma integração eficaz:</p>
+<p>1. <strong>Controle de Versão</strong>: Certifique-se de que os arquivos do seu projeto estejam versionados corretamente usando um sistema de controle de versão como o Git. Isso permite que você anexe facilmente os arquivos relevantes ao prompt de depuração.</p>
+<p>2. <strong>Integração Contínua</strong>: Incorpore o prompt de depuração no seu pipeline de integração contínua (CI). Acione automaticamente o prompt quando uma compilação falhar ou quando padrões de erro específicos forem detectados.</p>
+<p>3. <strong>Rastreamento de Problemas</strong>: Use o prompt de depuração em conjunto com seu sistema de rastreamento de problemas. Anexe a saída do prompt, incluindo o raciocínio passo a passo e as instruções de depuração, ao problema relevante para fácil referência e colaboração.</p>
+<p>4. <strong>Revisão de Código</strong>: Utilize o prompt de depuração durante as revisões de código. Anexe o prompt à solicitação de revisão e use a análise do Claude para facilitar discussões e identificar problemas potenciais no início do processo de desenvolvimento.</p>
+<p>Lembre-se de adaptar a abordagem de integração com base no seu ambiente de desenvolvimento específico, ferramentas e práticas da equipe.</p>
+<h2>Personalização e Extensibilidade</h2>
+<p>O Prompt Definitivo de Depuração para Claude foi projetado para ser personalizável e extensível para atender às suas necessidades específicas. Considere as seguintes opções de personalização:</p>
+<p>1. <strong>Modificações de Variáveis</strong>: Ajuste as variáveis predefinidas para melhor alinhar com a terminologia do seu projeto ou adicione novas variáveis para capturar informações adicionais de depuração.</p>
+<p>2. <strong>Estrutura do Prompt</strong>: Modifique a estrutura do prompt para enfatizar aspectos específicos do processo de depuração ou para incorporar etapas de análise adicionais.</p>
+<p>3. <strong>Adaptação de Linguagem</strong>: Adapte o prompt para trabalhar com diferentes linguagens de programação, modificando o formato do bloco de código e fornecendo exemplos específicos da linguagem.</p>
+<p>4. <strong>Integração com Outras Ferramentas</strong>: Estenda o prompt para integrar com outras ferramentas de depuração ou análise, como linters, profilers ou frameworks de teste.</p>
+<p>Sinta-se à vontade para experimentar com o prompt e compartilhar suas modificações ou melhorias com a comunidade. Juntos, podemos aprimorar continuamente a experiência de depuração com o Claude.</p>
+<h2>Conclusão</h2>
+<p>O Prompt Definitivo de Depuração para Claude é uma ferramenta poderosa que aproveita as capacidades avançadas de compreensão de linguagem e raciocínio do Claude para revolucionar seu fluxo de trabalho de depuração. Seguindo a abordagem estruturada e utilizando as opções de personalização, você pode identificar e resolver erros rapidamente, economizando um tempo de desenvolvimento valioso.</p>
+<p>Encorajamos você a experimentar o Prompt Definitivo de Depuração para Claude e vivenciar os benefícios em primeira mão. Se você tiver dúvidas, sugestões ou feedback, por favor não hesite em entrar em contato. Sua opinião é valiosa para moldar o futuro desta solução de depuração.</p>
+<p>Boa depuração com o Claude!</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-udpc">arckhe-udpc</a></div>
+</body>
+</html>
