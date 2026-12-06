@@ -1,4 +1,4 @@
-[![arckhe-udpc — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-udpc/)
+[![arckhe-udpc — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-udpc/guia/)
 
 # Prompt Definitivo de Depuração para Claude
 
